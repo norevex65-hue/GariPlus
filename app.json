@@ -28,9 +28,16 @@
       [
         "expo-splash-screen",
         {
-          "backgroundColor": "#208AEF",
-          "image": "./assets/images/splash-icon.png",
-          "imageWidth": 76
+          "backgroundColor": "#071B45",
+          "image": "./assets/images/gariplus-logo.png",
+          "imageWidth": 220
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "GariPlus accède à vos photos pour joindre les images de vos véhicules et chauffeurs.",
+          "microphonePermission": false
         }
       ]
     ],
